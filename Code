@@ -18,7 +18,7 @@ public class Main{
                board[row][col] = currentPlayer;
                if(checkWin()){
                    printBoard();
-                   System.out.println("Player " + currentPlayer + "wins!");
+                   System.out.println("Player " + currentPlayer + " wins!");
                    gameOver = true;
                }
                else if (isBoardFull()){
@@ -61,10 +61,9 @@ public class Main{
     }
     static boolean isBoardFull(){
         for(int i=0;i<3;i++)
-            for(int j=0;j<3;j++)
-            if(board[i][j] == ' ')
-            return false;
-            return true;
-        
+        for(int j=0;j<3;j++)
+        if(board[i][j] == ' ')
+        return false;
+        return true;
     }
 }
